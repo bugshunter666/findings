@@ -1,5 +1,7 @@
 # findings
 
+[![test](https://github.com/bugshunter666/findings/actions/workflows/test.yml/badge.svg)](https://github.com/bugshunter666/findings/actions/workflows/test.yml)
+
 A small archive of contract vulnerabilities I have found, each with a
 reproduction you can run.
 
